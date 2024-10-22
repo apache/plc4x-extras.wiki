@@ -5,5 +5,5 @@ plc4x-extras
 
 ***
 
-[Merlot](https://github.com/apache/plc4x-extras/wiki/plc4j.tools.merlot)
-
+* [Merlot](https://github.com/apache/plc4x-extras/wiki/plc4j.tools.merlot)
+* [Malbec](https://github.com/apache/plc4x-extras/wiki/plc4j.tools.malbec)

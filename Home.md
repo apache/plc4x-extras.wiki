@@ -3,7 +3,7 @@
 
 ```mermaid
 mindmap
-  root((plc4x))
+  root((plc4x-extras))
     plc4c
         examples
         integrations

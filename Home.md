@@ -39,10 +39,8 @@ mindmap
             opcua-server
             plc4x-server
             ui
-            merlot
-            ::icon(fa fa-book)
-            malbec
-            ::icon(fa fa-book)
+            ))merlot((
+            ))malbec((
 ```
 
 
